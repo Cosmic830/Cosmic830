@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey folks, I'm Cosmic830 💡
 
-<!--
-**Cosmic830/Cosmic830** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems programmer who enjoys martial arts
 
-Here are some ideas to get you started:
+**Tech I use:** `Zig` · `JavaScript & React` · `C++ & Python` · `Ruby` · `C & Linux` · `Swift`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### When I'm not coding
+
+- Loves indie music and drones
+- Weekends are for side projects and long walks
+
+### Languages
+
+- Native Hebrew, learning Estonian
+
+### About me
+
+- 🔭 Currently building a tool that scratches my own itch
+- 💬 Ask me about APIs
+- 🎯 Interested in APIs and web performance
+
+### On my radar
+
+- APIs
+- web performance
+- debugging
+
+_Have a good one!_
